@@ -1,0 +1,72 @@
+import type { Metadata, Viewport } from "next";
+import { Inter, Montserrat, Source_Serif_4 } from "next/font/google";
+import { notFound } from "next/navigation";
+import "@helios/brand-tokens/benelux.css";
+import "@/styles/globals.css";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { ConsentBanner } from "@/components/ConsentBanner";
+import { JsonLd } from "@/components/JsonLd";
+import { Motion } from "@/components/Motion";
+import { GlowPointer } from "@/components/ui/glow-pointer";
+import { SiteBackdrop } from "@/components/ui/SiteBackdrop";
+import { getDictionary } from "@/content/dictionary";
+import { htmlLang, isLocale, locales } from "@/lib/i18n";
+import { organizationJsonLd } from "@/lib/seo";
+import { siteUrl } from "@/lib/site";
+
+// Editorial serif for headlines (optical sizes: tighter display cuts at large sizes), Inter for reading
+// and interface text, Montserrat only for the logo wordmark (the logo's own lettering).
+const serif = Source_Serif_4({ subsets: ["latin"], axes: ["opsz"], variable: "--font-serif", display: "swap" });
+const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter", display: "swap" });
+const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "800"], variable: "--font-montserrat", display: "swap" });
+
+/** Runs before first paint: enables the hidden start states of scroll reveals only when JS is alive. */
+const jsFlag = "document.documentElement.classList.add('js')";
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
+
+export const viewport: Viewport = { themeColor: "#001520" };
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  const t = getDictionary(locale);
+  return {
+    metadataBase: new URL(siteUrl),
+    title: { default: t.meta.homeTitle, template: `%s | ${t.meta.siteName}` },
+    description: t.meta.homeDescription,
+  };
+}
+
+export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const t = getDictionary(locale);
+
+  return (
+    <html lang={htmlLang[locale]} className={`${serif.variable} ${inter.variable} ${montserrat.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
+      </head>
+      <body>
+        <SiteBackdrop />
+        <a className="skip-link" href="#main">
+          {t.a11y.skip}
+        </a>
+        <Header locale={locale} t={t} />
+        <main id="main" tabIndex={-1}>
+          {children}
+        </main>
+        <Footer locale={locale} t={t} />
+        <ConsentBanner locale={locale} t={t.consent} />
+        <Motion />
+        <GlowPointer />
+        <JsonLd data={organizationJsonLd()} />
+      </body>
+    </html>
+  );
+}
