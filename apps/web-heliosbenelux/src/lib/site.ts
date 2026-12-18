@@ -45,5 +45,3 @@ export const groupBrands = [
   { name: "SOL BI", suffix: "by Helios", url: "https://www.solbi.ai" },
 ];
 
-/** Canonical group case-study library on heliossolutions.co. TODO(S6): replace with real canonical URLs. */
-export const groupCaseUrl = (slug: string) => `https://www.heliossolutions.co/case-studies/${slug}/`;

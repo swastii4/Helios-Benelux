@@ -10,7 +10,7 @@ import { formString, useLeadSubmit } from "./useLeadSubmit";
 
 /** TechBuddy / channel-partner sign-up (PRD FR-P4, FR-F4). Replaces the "#" buttons on today's page. */
 export function PartnerForm({ locale, f, p }: { locale: Locale; f: Dictionary["forms"]; p: Dictionary["partnerPage"] }) {
-  const { submit, sending, status, setStatus, setTurnstileToken } = useLeadSubmit(locale, f.error);
+  const { submit, sending, status, setStatus, setTurnstileToken, turnstileKey } = useLeadSubmit(locale, f.error);
   const [errors, setErrors] = useState<Record<string, string>>({});
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -56,7 +56,7 @@ export function PartnerForm({ locale, f, p }: { locale: Locale; f: Dictionary["f
       <TextArea label={p.experience} name="experience" hint={f.messageHint} optionalLabel={f.optional} />
       <ConsentCheckbox locale={locale} f={f} error={errors.consent} />
       <Honeypot />
-      <Turnstile onToken={setTurnstileToken} language={locale} />
+      <Turnstile key={turnstileKey} onToken={setTurnstileToken} language={locale} />
       <FormStatus message={status} />
       <button type="submit" className="btn btn--primary" disabled={sending}>
         {sending ? f.sending : p.submit}

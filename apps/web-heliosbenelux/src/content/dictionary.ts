@@ -13,7 +13,7 @@ const nl = {
     siteName: "Helios Benelux",
     homeTitle: "Helios Benelux | Jouw eigen IT-team met Nederlandse regie",
     homeDescription:
-      "Een Nederlandse technisch architect en projectmanager met een remote engineeringteam dat jij samenstelt. Binnen 3 weken van start, voor software, modernisering, AI en data.",
+      "Een Nederlandse technisch architect en projectmanager met een remote engineeringteam dat jij samenstelt. Binnen 3 weken van start, voor software, AI en data.",
   },
   a11y: {
     skip: "Direct naar de inhoud",
@@ -63,8 +63,6 @@ const nl = {
   },
   lang: { label: "English", ariaLabel: "Switch to English", code: "EN" },
   hero: {
-    chip: `Team binnen ${facts.startWeeks.value} weken aan de slag`,
-    chipNote: "Met een Nederlandse tech lead als vast aanspreekpunt",
     title: ["Een Nederlandse tech lead.", "Jouw eigen team.", "Binnen 3 weken aan de slag."],
     titleAccent: ["tech lead", "eigen team", "3 weken"],
     lead: "Wij combineren een Nederlandse technisch architect en projectmanager met een remote engineeringteam dat jij samenstelt. Voor productontwikkeling, modernisering, AI en data.",
@@ -287,7 +285,7 @@ const nl = {
         ],
       },
       advice: {
-        description: "Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder dat je een heel team nodig hebt.",
+        description: "Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder een heel team.",
         intro: "Soms heb je geen team nodig, maar wel iemand die de juiste technische keuzes met je maakt. Onze architecten kijken naar je product, je kosten en je planning, en geven advies dat je direct kunt uitvoeren.",
         benefits: [
           { title: "Architectuur die meegroeit", body: "Van monoliet naar services, of juist bewust eenvoudig: we kiezen wat past bij je fase." },
@@ -479,12 +477,6 @@ const nl = {
       sections: ["Toepasselijkheid", "Gebruik van de website", "Intellectueel eigendom", "Aansprakelijkheid", "Toepasselijk recht"],
     },
   },
-  notFound: {
-    title: "Deze pagina bestaat niet",
-    titleAccent: "bestaat niet",
-    body: "De pagina die je zoekt is verplaatst of bestaat niet meer.",
-    home: "Naar de homepage",
-  },
   consent: {
     title: "Cookies",
     body: "We gebruiken alleen noodzakelijke cookies, tenzij je toestemming geeft voor analytische cookies. Daarmee meten we hoe de site wordt gebruikt.",
@@ -501,7 +493,7 @@ const en: Dictionary = {
     siteName: "Helios Benelux",
     homeTitle: "Helios Benelux | Your own IT team, led from the Netherlands",
     homeDescription:
-      "A Dutch technical architect and project manager with a remote engineering team you put together. Up and running within 3 weeks, for software, modernisation, AI and data.",
+      "A Dutch technical architect and project manager with a remote engineering team you put together. Up and running in 3 weeks, for software, AI and data.",
   },
   a11y: {
     skip: "Skip to content",
@@ -551,8 +543,6 @@ const en: Dictionary = {
   },
   lang: { label: "Nederlands", ariaLabel: "Bekijk in het Nederlands", code: "NL" },
   hero: {
-    chip: `Team up and running within ${facts.startWeeks.value} weeks`,
-    chipNote: "With a Dutch tech lead as your fixed contact",
     title: ["A Dutch tech lead.", "Your own team.", "Up and running within 3 weeks."],
     titleAccent: ["tech lead", "own team", "3 weeks"],
     lead: "We pair a Dutch technical architect and project manager with a remote engineering team that you put together. For product development, modernisation, AI and data.",
@@ -784,7 +774,7 @@ const en: Dictionary = {
         ],
       },
       ai: {
-        description: "AI and data that deliver measurable results: data models, Power BI dashboards and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the design.",
+        description: "AI and data that deliver measurable results: data models, Power BI and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the start.",
         intro: "AI only pays off when the data underneath is right. We start from your question and your data, and build dashboards, data platforms and AI applications that deliver measurable results.",
         benefits: [
           { title: "Data foundation first", body: "Data models and a data platform in Azure, from IoT data to real-time insight." },
@@ -966,12 +956,6 @@ const en: Dictionary = {
       title: "Terms of use",
       sections: ["Applicability", "Use of the website", "Intellectual property", "Liability", "Governing law"],
     },
-  },
-  notFound: {
-    title: "This page does not exist",
-    titleAccent: "does not exist",
-    body: "The page you are looking for has moved or no longer exists.",
-    home: "Go to the homepage",
   },
   consent: {
     title: "Cookies",

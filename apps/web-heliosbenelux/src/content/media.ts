@@ -68,12 +68,6 @@ export const pagePhotos = {
   },
 } satisfies Record<string, Photo>;
 
-/** Hero photo: a tech lead and a client in conversation (the audience: 30-40-year-old decision makers). */
-export const heroPhoto: Photo = {
-  src: unsplash("1551836022-d5d88e9218df"),
-  alt: { nl: "Een tech lead en een klant bespreken een project aan tafel", en: "A tech lead and a client discussing a project at a table" },
-};
-
 /** Floating photos on the "why teams start faster" stage (decorative, shown with a duotone treatment). */
 export const stagePhotos: string[] = [unsplash("1557804506-669a67965ba0"), unsplash("1542744173-8e7e53415bb0"), unsplash("1600880292089-90a7e086ee0c")];
 

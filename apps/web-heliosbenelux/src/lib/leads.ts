@@ -24,8 +24,8 @@ export const leadSchema = z.object({
   details: z.record(z.string(), z.unknown()).default({}),
   pagePath: z.string().max(300).default(""),
   turnstileToken: z.string().max(4096).optional(),
-  /** Honeypot: must stay empty. */
-  hp: z.string().max(0).optional(),
+  /** Honeypot: stays empty for people. Any value is accepted here so the API can answer bots with a fake success. */
+  hp: z.string().max(500).optional(),
 });
 
 export type LeadInput = z.input<typeof leadSchema>;

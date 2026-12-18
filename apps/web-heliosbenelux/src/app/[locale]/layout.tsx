@@ -12,7 +12,7 @@ import { GlowPointer } from "@/components/ui/glow-pointer";
 import { SiteBackdrop } from "@/components/ui/SiteBackdrop";
 import { getDictionary } from "@/content/dictionary";
 import { htmlLang, isLocale, locales } from "@/lib/i18n";
-import { organizationJsonLd } from "@/lib/seo";
+import { ogImage, organizationJsonLd } from "@/lib/seo";
 import { siteUrl } from "@/lib/site";
 
 // Editorial serif for headlines (optical sizes: tighter display cuts at large sizes), Inter for reading
@@ -39,6 +39,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(siteUrl),
     title: { default: t.meta.homeTitle, template: `%s | ${t.meta.siteName}` },
     description: t.meta.homeDescription,
+    applicationName: t.meta.siteName,
+    openGraph: { siteName: t.meta.siteName, type: "website", images: [ogImage(locale)] },
+    twitter: { card: "summary_large_image", images: [ogImage(locale).url] },
+    formatDetection: { telephone: false, email: false, address: false },
   };
 }
 

@@ -13,7 +13,7 @@ type ContactIntent = (typeof contactIntents)[number];
 
 /** One contact form with an intent selector, replacing the four forms on today's page (PRD FR-C2, FR-F2). */
 export function ContactForm({ locale, f }: { locale: Locale; f: Dictionary["forms"] }) {
-  const { submit, sending, status, setStatus, setTurnstileToken } = useLeadSubmit(locale, f.error);
+  const { submit, sending, status, setStatus, setTurnstileToken, turnstileKey } = useLeadSubmit(locale, f.error);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [intent, setIntent] = useState<ContactIntent>("general");
   const intentId = useId();
@@ -92,7 +92,7 @@ export function ContactForm({ locale, f }: { locale: Locale; f: Dictionary["form
       <Checkbox name="newsletter">{f.newsletter}</Checkbox>
       <ConsentCheckbox locale={locale} f={f} error={errors.consent} />
       <Honeypot />
-      <Turnstile onToken={setTurnstileToken} language={locale} />
+      <Turnstile key={turnstileKey} onToken={setTurnstileToken} language={locale} />
       <FormStatus message={status} />
       <button type="submit" className="btn btn--primary btn--lg form__submit" disabled={sending} aria-busy={sending || undefined}>
         {sending && <span className="spinner" aria-hidden="true" />}

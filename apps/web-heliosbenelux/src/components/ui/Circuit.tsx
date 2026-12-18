@@ -6,8 +6,7 @@
  * logo colours travels out along a trace, like data leaving the hub for the team. Quiet by design:
  * hairline navy lines, a handful of slow pulses, nothing turning.
  *
- *   variant "hero"     homepage hero: the full field, drawing itself in, with pulses
- *   variant "page"     inner page heroes and banners: the same, around the photo
+ *   variant "page"     the partner band: traces route out from a hub, with pulses
  *   variant "ambient"  the fixed site backdrop: faint traces from two corners, no pulses, held still
  *
  * Paths are computed once (seeded, so server and client agree), hairlines keep their width at any size.
@@ -79,7 +78,6 @@ function traces({ cx, cy, w, h, count, seed, pulses }: Hub): Trace[] {
 }
 
 const HUBS = {
-  hero: [{ cx: 1090, cy: 380, w: 380, h: 300, count: 26, seed: 7, pulses: 7 }],
   page: [{ cx: 1100, cy: 340, w: 480, h: 360, count: 24, seed: 11, pulses: 6 }],
   ambient: [
     { cx: 1500, cy: 960, w: 200, h: 200, count: 14, seed: 23, pulses: 0 },

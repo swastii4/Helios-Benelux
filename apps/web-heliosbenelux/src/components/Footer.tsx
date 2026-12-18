@@ -29,7 +29,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary }) {
 
   return (
     <footer className="site-footer">
-      <GlowBackground variant="night" grid={false} />
+      <GlowBackground />
 
       <div className="container footer-cta" data-reveal="">
         <div>

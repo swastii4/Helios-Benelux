@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 
 type TurnstileApi = {
-  render: (el: HTMLElement, opts: { sitekey: string; callback: (token: string) => void; language?: string; "expired-callback"?: () => void }) => string;
+  render: (el: HTMLElement, opts: { sitekey: string; callback: (token: string) => void; language?: string; "expired-callback"?: () => void; "error-callback"?: () => void }) => string;
   remove: (id: string) => void;
 };
 declare global {
@@ -25,7 +25,7 @@ export function Turnstile({ onToken, language }: { onToken: (token: string) => v
     const el = ref.current;
     const render = () => {
       if (window.turnstile && el && !widgetId) {
-        widgetId = window.turnstile.render(el, { sitekey: siteKey, callback: onToken, language, "expired-callback": () => onToken("") });
+        widgetId = window.turnstile.render(el, { sitekey: siteKey, callback: onToken, language, "expired-callback": () => onToken(""), "error-callback": () => onToken("") });
       }
     };
     if (window.turnstile) render();

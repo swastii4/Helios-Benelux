@@ -34,6 +34,7 @@ process.env.NEXT_PUBLIC_SITE_URL = "https://www.heliosbenelux.nl";
 const { getDictionary } = require(path.join(src, "content/dictionary.ts"));
 const { publishedCases } = require(path.join(src, "content/cases.ts"));
 const { faqs } = require(path.join(src, "content/faq.ts"));
+const { caseSeoTitles } = require(path.join(src, "content/cases/seo-titles.ts"));
 const { sortedInsights } = require(path.join(src, "content/insights.ts"));
 const { localePath, serviceKeys } = require(path.join(src, "lib/i18n.ts"));
 const { legacyRedirects } = require(path.join(src, "lib/redirects.ts"));
@@ -346,7 +347,7 @@ for (const c of publishedCases) {
   w("| | Nederlands | English |");
   w("|---|---|---|");
   w(`| URL | ${url(localePath("nl", "work", c.slug))} | ${url(localePath("en", "work", c.slug))} |`);
-  w(`| Title tag | ${brand(c.title.nl)} | ${brand(c.title.en)} |`);
+  w(`| Title tag | ${brand((caseSeoTitles[c.slug] || c.title).nl)} | ${brand((caseSeoTitles[c.slug] || c.title).en)} |`);
   w(`| Meta description | ${c.summary.nl} | ${c.summary.en} |`);
   w(`| Industry / service | ${c.industry.nl} / ${c.service.nl} | ${c.industry.en} / ${c.service.en} |`);
   w(`| Client | ${c.client.nl} | ${c.client.en} |`);

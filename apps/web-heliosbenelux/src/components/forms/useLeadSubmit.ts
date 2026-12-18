@@ -11,6 +11,8 @@ export function useLeadSubmit(locale: Locale, errorMessage: string) {
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState<string>();
   const [turnstileToken, setTurnstileToken] = useState("");
+  // Turnstile tokens are single-use: after a failed attempt, a new key remounts the widget for a fresh token.
+  const [turnstileKey, setTurnstileKey] = useState(0);
 
   const submit = useCallback(
     async (lead: Omit<LeadInput, "locale" | "pagePath" | "turnstileToken">) => {
@@ -28,13 +30,15 @@ export function useLeadSubmit(locale: Locale, errorMessage: string) {
         router.push(localePath(locale, "thanks"));
       } catch {
         setStatus(errorMessage);
+        setTurnstileToken("");
+        setTurnstileKey((k) => k + 1);
         setSending(false);
       }
     },
     [locale, errorMessage, router, turnstileToken],
   );
 
-  return { submit, sending, status, setStatus, setTurnstileToken };
+  return { submit, sending, status, setStatus, setTurnstileToken, turnstileKey };
 }
 
 export const formString = (data: FormData, key: string) => String(data.get(key) ?? "").trim();

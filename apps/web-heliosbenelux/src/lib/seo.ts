@@ -15,6 +15,16 @@ type PageMetaInput = {
   absoluteTitle?: boolean;
 };
 
+/** The social preview image per locale (app/og-nl.png, app/og-en.png). */
+export function ogImage(locale: Locale) {
+  return {
+    url: `${siteUrl}/og-${locale}.png`,
+    width: 1200,
+    height: 630,
+    alt: locale === "nl" ? "Helios Benelux: een Nederlandse tech lead, jouw eigen team, binnen 3 weken aan de slag" : "Helios Benelux: a Dutch tech lead, your own team, up and running within 3 weeks",
+  };
+}
+
 /** Canonical + hreflang (nl, en, x-default) for every page (PRD FR-G2, FR-G11). */
 export function pageMetadata({ locale, key, rest = [], title, description, noindex, alternates = true, absoluteTitle }: PageMetaInput): Metadata {
   const canonical = `${siteUrl}${localePath(locale, key, ...rest)}`;
@@ -34,7 +44,15 @@ export function pageMetadata({ locale, key, rest = [], title, description, noind
       url: canonical,
       siteName: company.brandName,
       locale: locale === "nl" ? "nl_NL" : "en_GB",
+      alternateLocale: locale === "nl" ? ["en_GB"] : ["nl_NL"],
       type: "website",
+      images: [ogImage(locale)],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage(locale).url],
     },
   };
 }

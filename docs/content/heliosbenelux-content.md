@@ -1,6 +1,6 @@
 # heliosbenelux.nl: complete site content, structured for SEO, AEO and GEO
 
-Generated from the site's content files on 2026-12-17 with `pnpm content:doc`. Do not edit by hand: change the content in `apps/web-heliosbenelux/src/content/` and regenerate.
+Generated from the site's content files on 2026-12-18 with `pnpm content:doc`. Do not edit by hand: change the content in `apps/web-heliosbenelux/src/content/` and regenerate.
 
 Rules behind every element below: [SEO, AEO and GEO guide](../seo-aeo-geo-guide.md).
 
@@ -49,7 +49,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
 | URL | https://www.heliosbenelux.nl/ | https://www.heliosbenelux.nl/en |
 | Primary query | remote ontwikkelteam met Nederlandse projectleiding | remote development team with Dutch project management |
 | Title tag | Helios Benelux | Jouw eigen IT-team met Nederlandse regie | Helios Benelux | Your own IT team, led from the Netherlands |
-| Meta description | Een Nederlandse technisch architect en projectmanager met een remote engineeringteam dat jij samenstelt. Binnen 3 weken van start, voor software, modernisering, AI en data. | A Dutch technical architect and project manager with a remote engineering team you put together. Up and running within 3 weeks, for software, modernisation, AI and data. |
+| Meta description | Een Nederlandse technisch architect en projectmanager met een remote engineeringteam dat jij samenstelt. Binnen 3 weken van start, voor software, AI en data. | A Dutch technical architect and project manager with a remote engineering team you put together. Up and running in 3 weeks, for software, AI and data. |
 | H1 | Een Nederlandse tech lead. Jouw eigen team. Binnen 3 weken aan de slag. | A Dutch tech lead. Your own team. Up and running within 3 weeks. |
 | H1 keywords (orange) | tech lead, eigen team, 3 weken | tech lead, own team, 3 weeks |
 | Schema | Organization + ProfessionalService, WebSite, FAQPage | Organization + ProfessionalService, WebSite, FAQPage |
@@ -59,8 +59,6 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
 **Nederlands**
 
 - **hero**:
-  - **chip**: Team binnen 3 weken aan de slag
-  - **chipNote**: Met een Nederlandse tech lead als vast aanspreekpunt
   - **title**:
     - Een Nederlandse tech lead.
     - Jouw eigen team.
@@ -210,8 +208,6 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
 **English**
 
 - **hero**:
-  - **chip**: Team up and running within 3 weeks
-  - **chipNote**: With a Dutch tech lead as your fixed contact
   - **title**:
     - A Dutch tech lead.
     - Your own team.
@@ -429,7 +425,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
         - Flexibel opschalen
           - **body**: Meer capaciteit nodig, of juist minder? Je schaalt per sprint op of af.
     - **advice**:
-      - **description**: Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder dat je een heel team nodig hebt.
+      - **description**: Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder een heel team.
       - **intro**: Soms heb je geen team nodig, maar wel iemand die de juiste technische keuzes met je maakt. Onze architecten kijken naar je product, je kosten en je planning, en geven advies dat je direct kunt uitvoeren.
       - **benefits**:
         - Architectuur die meegroeit
@@ -498,7 +494,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
         - Ship faster
           - **body**: DevOps and CI/CD, so new versions go live more often and more safely.
     - **ai**:
-      - **description**: AI and data that deliver measurable results: data models, Power BI dashboards and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the design.
+      - **description**: AI and data that deliver measurable results: data models, Power BI and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the start.
       - **intro**: AI only pays off when the data underneath is right. We start from your question and your data, and build dashboards, data platforms and AI applications that deliver measurable results.
       - **benefits**:
         - Data foundation first
@@ -617,7 +613,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/diensten/technisch-advies | https://www.heliosbenelux.nl/en/services/technical-advice |
 | Title tag | Technisch advies | Helios Benelux | Technical advice | Helios Benelux |
-| Meta description | Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder dat je een heel team nodig hebt. | Technical advice from experienced architects: architecture, cloud, DevOps and CI/CD. Faster to market and lower IT costs, without needing a whole team. |
+| Meta description | Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder een heel team. | Technical advice from experienced architects: architecture, cloud, DevOps and CI/CD. Faster to market and lower IT costs, without needing a whole team. |
 | H1 | Technisch advies | Technical advice |
 | H1 keywords (orange) | (automatic: whole title) | (automatic: whole title) |
 | Schema | Service, FAQPage, BreadcrumbList | Service, FAQPage, BreadcrumbList |
@@ -642,7 +638,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
       - Klanten
     - **note**: Monoliet opgesplitst in services
 - **page**:
-  - **description**: Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder dat je een heel team nodig hebt.
+  - **description**: Technisch advies van ervaren architecten: architectuur, cloud, DevOps en CI/CD. Sneller naar de markt en lagere IT-kosten, zonder een heel team.
   - **intro**: Soms heb je geen team nodig, maar wel iemand die de juiste technische keuzes met je maakt. Onze architecten kijken naar je product, je kosten en je planning, en geven advies dat je direct kunt uitvoeren.
   - **benefits**:
     - Architectuur die meegroeit
@@ -710,7 +706,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/diensten/ai-en-data | https://www.heliosbenelux.nl/en/services/ai-and-data |
 | Title tag | AI en data | Helios Benelux | AI and data | Helios Benelux |
-| Meta description | AI en data die meetbaar iets opleveren: datamodellen, Power BI-dashboards en dataplatforms in Azure. Met AVG, NIS2 en de AI-verordening vanaf het ontwerp. | AI and data that deliver measurable results: data models, Power BI dashboards and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the design. |
+| Meta description | AI en data die meetbaar iets opleveren: datamodellen, Power BI-dashboards en dataplatforms in Azure. Met AVG, NIS2 en de AI-verordening vanaf het ontwerp. | AI and data that deliver measurable results: data models, Power BI and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the start. |
 | H1 | AI en data | AI and data |
 | H1 keywords (orange) | (automatic: whole title) | (automatic: whole title) |
 | Schema | Service, FAQPage, BreadcrumbList | Service, FAQPage, BreadcrumbList |
@@ -765,7 +761,7 @@ Used identically on the site, in the schema, in /llms.txt and (to do) on LinkedI
       - South
     - **note**: Answered from your own data
 - **page**:
-  - **description**: AI and data that deliver measurable results: data models, Power BI dashboards and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the design.
+  - **description**: AI and data that deliver measurable results: data models, Power BI and data platforms in Azure. With GDPR, NIS2 and the AI Act built in from the start.
   - **intro**: AI only pays off when the data underneath is right. We start from your question and your data, and build dashboards, data platforms and AI applications that deliver measurable results.
   - **benefits**:
     - Data foundation first
@@ -1633,7 +1629,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/web-based-email-service | https://www.heliosbenelux.nl/en/our-work/web-based-email-service |
-| Title tag | Veilige SaaS-webmail voor organisaties, gebruikt door meer dan 6 miljoen mensen | Helios Benelux | Secure SaaS web email for organisations, used by more than 6 million people | Helios Benelux |
+| Title tag | SaaS-webmail voor 6 miljoen gebruikers | Helios Benelux | SaaS webmail for 6 million users | Helios Benelux |
 | Meta description | Een Nederlandse softwareaanbieder wilde veilige, betaalbare webmail met chat, video en agenda. Nu gebruiken meer dan 6 miljoen mensen de app. | A Dutch software provider wanted secure, affordable web email with chat, video and calendar. More than 6 million people now use the app. |
 | Industry / service | IT & communicatie / SaaS-productontwikkeling | IT & communication / SaaS product engineering |
 | Client | Nederlandse aanbieder van zakelijke communicatiesoftware | Dutch provider of business communication software |
@@ -1725,7 +1721,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/cloud-based-solution-for-staff-augmentation-process | https://www.heliosbenelux.nl/en/our-work/cloud-based-solution-for-staff-augmentation-process |
-| Title tag | Cloudplatform voor detachering: van on-premise software naar multi-tenant SaaS | Helios Benelux | Cloud platform for staff augmentation: from on-premise software to multi-tenant SaaS | Helios Benelux |
+| Title tag | Detacheringssoftware naar multi-tenant SaaS | Helios Benelux | Staffing software moved to multi-tenant SaaS | Helios Benelux |
 | Meta description | Een Nederlands detacheringsbureau verving zijn oude systeem door een SaaS-platform voor vacatures, kandidaten, huisvesting, vervoer en salarissen. | A Dutch staffing consultancy replaced its old system with a SaaS platform for vacancies, candidates, housing, transport and payroll. |
 | Industry / service | Detachering & HR / Legacy-modernisering & cloud | Staffing & HR / Legacy modernisation & cloud |
 | Client | Nederlands detacheringsbureau | Dutch staff augmentation consultancy |
@@ -1810,7 +1806,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/smart-bike-renting-system | https://www.heliosbenelux.nl/en/our-work/smart-bike-renting-system |
-| Title tag | White-label platform voor online fietsverhuur voor een verhuurder in Amsterdam | Helios Benelux | White-label online bike rental platform for a rental company in Amsterdam | Helios Benelux |
+| Title tag | Platform voor online fietsverhuur, Amsterdam | Helios Benelux | Online bike rental platform, Amsterdam | Helios Benelux |
 | Meta description | Een fietsverhuurder in Amsterdam wilde online reserveren en verhuren, en het platform als SaaS aanbieden aan andere eigenaren van fietsvloten. | An Amsterdam bike rental company wanted online booking and rental, and to offer the platform as SaaS to other bicycle fleet owners. |
 | Industry / service | Mobiliteit & logistiek / SaaS-productontwikkeling | Mobility & logistics / SaaS product engineering |
 | Client | Fietsverhuurbedrijf in Amsterdam (bestaande klant) | Bike rental company in Amsterdam (existing client) |
@@ -1897,7 +1893,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/patient-identificatie-en-data-management-via-gebruik-van-blockchain | https://www.heliosbenelux.nl/en/our-work/patient-identificatie-en-data-management-via-gebruik-van-blockchain |
-| Title tag | Patiëntidentificatie en veilige gegevensdeling tussen zorgverleners met blockchain | Helios Benelux | Patient identification and secure data sharing between care providers with blockchain | Helios Benelux |
+| Title tag | Patiëntdata veilig delen met blockchain | Helios Benelux | Secure patient data sharing on blockchain | Helios Benelux |
 | Meta description | Patiëntgegevens zaten vast in losse systemen van zorgverleners. Helios bouwde een blockchainplatform waarop de patiënt zelf bepaalt wie meekijkt. | Patient data was stuck in separate care-provider systems. Helios built a blockchain platform where patients decide who may see their data. |
 | Industry / service | Zorg / Interoperabiliteit & databeveiliging | Healthcare / Interoperability & data security |
 | Client | Europese aanbieder van zorgoplossingen | European healthcare solutions provider |
@@ -1978,7 +1974,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/data-visualisation-using-powerbi | https://www.heliosbenelux.nl/en/our-work/data-visualisation-using-powerbi |
-| Title tag | Realtime Power BI-dashboards voor voorspellend onderhoud aan liften | Helios Benelux | Real-time Power BI dashboards for predictive lift maintenance | Helios Benelux |
+| Title tag | Power BI-dashboards voor liftonderhoud | Helios Benelux | Power BI dashboards for lift maintenance | Helios Benelux |
 | Meta description | Een aanbieder van liftdiagnose had zijn liften via IoT aan de cloud gekoppeld, maar miste overzicht. Power BI-rapporten geven technici nu direct inzicht. | A lift diagnostics provider had connected its lifts to the cloud through IoT but lacked overview. Power BI reports now give technicians instant insight. |
 | Industry / service | Industrie / Data & BI | Industry / Data & BI |
 | Client | Aanbieder van liftdiagnose, monitoring op afstand en voorspellend onderhoud | Provider of lift diagnostics, remote monitoring and predictive maintenance |
@@ -2059,7 +2055,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/iot-ai-based-software-for-cnc-machines | https://www.heliosbenelux.nl/en/our-work/iot-ai-based-software-for-cnc-machines |
-| Title tag | IoT- en AI-software die meer dan 40 typen fabricage- en CNC-machines aanstuurt | Helios Benelux | IoT and AI software that controls more than 40 types of fabrication and CNC machine | Helios Benelux |
+| Title tag | IoT- en AI-software voor CNC-machines | Helios Benelux | IoT and AI software for CNC machines | Helios Benelux |
 | Meta description | Een Amerikaanse fabrikant van maatwerk-plaatwerk wilde minder materiaalverlies en meer output. Wij vernieuwden zijn software met IoT en voorspellende AI. | A US custom fabrication company wanted less material scrap and more output. We rebuilt its machine software with IoT and AI-based predictive analytics. |
 | Industry / service | Industrie / IoT & AI | Industry / IoT & AI |
 | Client | Amerikaanse marktleider in maatwerkoplossingen voor plaatbewerking en fabricage | US industry leader in custom fabrication solutions |
@@ -2151,7 +2147,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/iot-based-health-telemonitoring-application | https://www.heliosbenelux.nl/en/our-work/iot-based-health-telemonitoring-application |
-| Title tag | IoT-telemonitoring-app voor chronisch zieken: thuis meten, alerts en videoconsult | Helios Benelux | IoT telemonitoring app for chronic conditions: home readings, alerts and video calls | Helios Benelux |
+| Title tag | IoT-telemonitoring-app voor chronisch zieken | Helios Benelux | IoT telemonitoring app for chronic patients | Helios Benelux |
 | Meta description | Een Europese zorgaanbieder wilde metingen van medische apparaten automatisch verzamelen, zodat chronisch zieken veilig en zelfstandig thuis kunnen wonen. | A European care provider wanted medical-device readings collected automatically, so people with chronic illnesses can live safely and independently at home. |
 | Industry / service | Zorg / IoT & mobiel | Healthcare / IoT & mobile |
 | Client | Europese aanbieder van zorgoplossingen | European healthcare solutions provider |
@@ -2238,7 +2234,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/iot-enabled-concrete-temperature-strength-measurement-software | https://www.heliosbenelux.nl/en/our-work/iot-enabled-concrete-temperature-strength-measurement-software |
-| Title tag | IoT-software voor realtime meting van betontemperatuur en druksterkte in de bouw | Helios Benelux | IoT software for real-time concrete temperature and strength measurement in construction | Helios Benelux |
+| Title tag | IoT-meting van betontemperatuur en -sterkte | Helios Benelux | IoT concrete strength monitoring | Helios Benelux |
 | Meta description | Een Nederlands betontechnologiebedrijf wilde druksterkte en hydratatietemperatuur van beton op afstand volgen. Het project begon in 2007. | A Dutch concrete technology company wanted to monitor the compressive strength and hydration temperature of concrete remotely. The project began in 2007. |
 | Industry / service | Bouw / IoT-software | Construction / IoT software |
 | Client | Nederlands kennisbedrijf in betontechnologie dat beslissingsondersteunende tools voor bouworganisaties ontwikkelt | Dutch concrete technology specialist that develops decision support tools for construction organisations |
@@ -2324,7 +2320,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/platform-for-gdpr-compliance-integration | https://www.heliosbenelux.nl/en/our-work/platform-for-gdpr-compliance-integration |
-| Title tag | AVG-complianceplatform voor bedrijven: verzoeken, audits en datalekken op één plek | Helios Benelux | GDPR compliance platform for businesses: requests, audits and data breaches in one place | Helios Benelux |
+| Title tag | AVG-complianceplatform voor bedrijven | Helios Benelux | GDPR compliance platform for businesses | Helios Benelux |
 | Meta description | Een Ierse organisatie wilde bedrijven online helpen AVG-compliant te worden. Wij bouwden een cloudplatform om naleving te volgen en te bewaken. | An Irish company wanted to help businesses become GDPR compliant online. We built a cloud platform to track and monitor compliance. |
 | Industry / service | Compliance / SaaS-productontwikkeling | Compliance / SaaS product engineering |
 | Client | Ierse aanbieder van AVG-compliancediensten | Irish provider of GDPR compliance services |
@@ -2415,7 +2411,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/e-commerce-magento | https://www.heliosbenelux.nl/en/our-work/e-commerce-magento |
-| Title tag | Magento-webshops in Nederland en Ierland: nieuw platform, optimalisatie en Magento 2 | Helios Benelux | Magento webshops in the Netherlands and Ireland: new platform, optimisation, Magento 2 | Helios Benelux |
+| Title tag | Magento-webshops en migratie naar Magento 2 | Helios Benelux | Magento web shops and Magento 2 migration | Helios Benelux |
 | Meta description | Drie Magento-projecten: een nieuw platform voor een Nederlandse promotieartikelenleverancier, een Ierse ruitersportwebshop en een upgrade naar Magento 2. | Three Magento projects: a new platform for a Dutch promotional products supplier, an Irish equestrian webshop and an upgrade to Magento 2. |
 | Industry / service | Retail & e-commerce / E-commerce | Retail & e-commerce / E-commerce |
 | Client | Een Nederlandse leverancier van promotieartikelen, een Ierse ruitersportwinkel (via een Ierse digital agency) en een Nederlands bedrijf in winkel- en onlineverkoop | A Dutch promotional products supplier, an Irish equestrian store (through an Irish digital agency) and a Dutch bricks-and-mortar and online retailer |
@@ -2511,7 +2507,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/telematics-fleet-management | https://www.heliosbenelux.nl/en/our-work/telematics-fleet-management |
-| Title tag | Fleetmanagement-app, chauffeurscommunicatie en AI-rijscores voor een telematicabedrijf | Helios Benelux | Fleet apps, driver messaging and AI driver scorecards for a telematics provider | Helios Benelux |
+| Title tag | Fleetmanagement-apps en AI-rijscores | Helios Benelux | Fleet management apps and AI driver scores | Helios Benelux |
 | Meta description | Een internationale telematica-aanbieder kreeg van Helios een fleetmanagement-app, een communicatie-app voor chauffeurs en AI-scores voor veiliger rijgedrag. | For a global telematics provider, Helios built a fleet management app, a driver–manager communicator and AI scorecards for safer driving. |
 | Industry / service | Mobiliteit & logistiek / Mobiele apps | Mobility & logistics / Mobile apps |
 | Client | Internationale aanbieder van fleetmanagement, telematica, ELD en voertuigbeveiliging, actief in Afrika, Europa en Zuidoost-Azië | Global provider of fleet management, telematics, ELD and vehicle security services, active in Africa, Europe and South-East Asia |
@@ -2607,7 +2603,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/ai-blockchain-based-platform-for-empowering-football-transfers | https://www.heliosbenelux.nl/en/our-work/ai-blockchain-based-platform-for-empowering-football-transfers |
-| Title tag | Blockchain- en AI-platform voor veilige, transparante voetbaltransfers | Helios Benelux | Blockchain and AI platform for secure, transparent football transfers | Helios Benelux |
+| Title tag | Blockchain en AI voor voetbaltransfers | Helios Benelux | Blockchain and AI for football transfers | Helios Benelux |
 | Meta description | Een SaaS-platform op Hyperledger waarop clubs, agenten en spelers transfers veilig, transparant en volgens de regels afhandelen. | A SaaS platform on Hyperledger where clubs, agents and players handle transfers securely, transparently and in line with the regulations. |
 | Industry / service | Sport / Blockchain | Sports / Blockchain |
 | Client | Initiatiefnemer van een transferplatform voor voetbalcompetities | Founder of a transfer platform for football leagues |
@@ -2696,7 +2692,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/ai-driven-car-recognition-system | https://www.heliosbenelux.nl/en/our-work/ai-driven-car-recognition-system |
-| Title tag | AI-herkenning van auto’s op foto’s voor een Europese occasionhandel | Helios Benelux | AI car recognition from photos for a European used-car business | Helios Benelux |
+| Title tag | AI-herkenning van auto’s op foto’s | Helios Benelux | AI car recognition from photos | Helios Benelux |
 | Meta description | Een Europese occasionspecialist laat auto’s op verkoopfoto’s automatisch herkennen op merk en model, en beheert prijzen per type, merk en model. | A European used-car leader automatically recognises cars by brand and model in sellers’ photos, and manages prices by type, brand and model. |
 | Industry / service | Automotive / AI & computer vision | Automotive / AI & computer vision |
 | Client | Toonaangevend Europees bedrijf in gebruikte auto’s | Leading European used-car business |
@@ -2779,7 +2775,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/an-online-platform-for-car-insurance | https://www.heliosbenelux.nl/en/our-work/an-online-platform-for-car-insurance |
-| Title tag | Vernieuwd SaaS-platform voor autoverzekeringen, verkocht via dealers en callcenters | Helios Benelux | Rebuilt SaaS platform for car insurance sold through car dealers and call centres | Helios Benelux |
+| Title tag | SaaS-platform voor autoverzekeringen | Helios Benelux | SaaS platform for car insurance | Helios Benelux |
 | Meta description | Een verzekeringsmakelaar liet zijn boekingsplatform voor autoverzekeringen herbouwen als SaaS-platform voor 150 autodealers en ruim 200 agenten. | An insurance broker had its car insurance booking platform rebuilt as a SaaS platform for 150 car dealers and more than 200 call centre agents. |
 | Industry / service | Verzekeringen / SaaS-productontwikkeling | Insurance / SaaS product engineering |
 | Client | Gevestigde verzekeringsmakelaar, gesteund door een van de grootste verzekeraars van Europa | Established insurance broker, backed by one of Europe’s largest insurance organisations |
@@ -2863,7 +2859,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/cloud-based-erp-solution-for-child-care-centers | https://www.heliosbenelux.nl/en/our-work/cloud-based-erp-solution-for-child-care-centers |
-| Title tag | Cloud-ERP voor kinderopvang met apps voor directie, medewerkers en ouders | Helios Benelux | Cloud ERP for childcare centres with apps for directors, teachers and parents | Helios Benelux |
+| Title tag | Cloud-ERP en apps voor kinderopvang | Helios Benelux | Cloud ERP and apps for childcare centres | Helios Benelux |
 | Meta description | Een Amerikaanse kinderopvangorganisatie met ruim 20 jaar ervaring automatiseerde haar beheer met een modulair cloud-ERP, ook geschikt voor andere centra. | A US childcare provider with more than 20 years of experience automated its management with a modular cloud ERP that other centres can use too. |
 | Industry / service | Kinderopvang / SaaS-productontwikkeling | Childcare / SaaS product engineering |
 | Client | Aanbieder van kinderdagopvang in de Verenigde Staten, met ruim 20 jaar ervaring | Day care provider in the United States, with more than 20 years of experience |
@@ -2949,7 +2945,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/e-commerce-platform-for-local-artisans | https://www.heliosbenelux.nl/en/our-work/e-commerce-platform-for-local-artisans |
-| Title tag | Online marktplaats en apps voor lokale ambachtelijke producenten in Zwitserland | Helios Benelux | Online marketplace and apps for local artisan producers in Switzerland | Helios Benelux |
+| Title tag | Marktplaats en apps voor lokale makers | Helios Benelux | Marketplace and apps for local artisans | Helios Benelux |
 | Meta description | Een Zwitserse handelaar in ambachtelijke specialiteiten kreeg een webplatform en mobiele apps waarop lokale makers hun producten verkopen. | A Swiss trader in artisan specialities got a web platform and mobile apps where local makers sell and promote their products. |
 | Industry / service | Retail & e-commerce / E-commerce | Retail & e-commerce / E-commerce |
 | Client | Zwitserse handelaar in ambachtelijke specialiteiten | Swiss trader in artisan speciality goods |
@@ -3038,7 +3034,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/e-learning-platform | https://www.heliosbenelux.nl/en/our-work/e-learning-platform |
-| Title tag | E-learningplatform met certificering voor managementtraining in Amsterdam | Helios Benelux | E-learning platform with certification for management training in Amsterdam | Helios Benelux |
+| Title tag | E-learningplatform met certificering | Helios Benelux | E-learning platform with certification | Helios Benelux |
 | Meta description | Een Amsterdamse aanbieder van professionele opleidingen kreeg een e-learningplatform met zelfstudiemodules, voortgangsregistratie en QIP-certificering. | An Amsterdam provider of professional training got an e-learning platform with self-paced modules, progress tracking and QIP certification. |
 | Industry / service | Onderwijs / Webplatform | Education / Web platform |
 | Client | Aanbieder van professionele opleidingen in Amsterdam | Professional training provider in Amsterdam |
@@ -3121,7 +3117,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/optimization-of-vending-machine-management-software | https://www.heliosbenelux.nl/en/our-work/optimization-of-vending-machine-management-software |
-| Title tag | Beheersoftware voor verkoopautomaten naar de cloud, met meertalig voorraadbeheer | Helios Benelux | Vending machine management software moved to the cloud, with multilingual inventory | Helios Benelux |
+| Title tag | Verkoopautomaatbeheer naar de cloud | Helios Benelux | Vending machine software moved to the cloud | Helios Benelux |
 | Meta description | Een Frans IT-bedrijf liet zijn software voor automatenbeheer naar de cloud brengen en uitbreiden. Daarna namen meer dan 100 klanten een abonnement. | A French IT company had its vending machine management software moved to the cloud and extended. Afterwards, more than 100 customers subscribed. |
 | Industry / service | Retail & e-commerce / Legacy-modernisering & cloud | Retail & e-commerce / Legacy modernisation & cloud |
 | Client | Frans IT-bedrijf met software voor automatenbeheer | French IT company with vending machine management software |
@@ -3207,7 +3203,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/platform-for-finding-doctors-appointment-scheduling | https://www.heliosbenelux.nl/en/our-work/platform-for-finding-doctors-appointment-scheduling |
-| Title tag | Platform om artsen te vinden en online afspraken te maken, voor de Duitse zorg | Helios Benelux | Platform to find doctors and book appointments online for German healthcare | Helios Benelux |
+| Title tag | Artsen vinden en online afspraken maken | Helios Benelux | Find a doctor and book appointments online | Helios Benelux |
 | Meta description | Een Duitse informatieaanbieder met gegevens van ruim 370.000 zorginstellingen kreeg een platform voor online afspraken, vacatures en een apotheekwebshop. | A German information provider with data on 370,000+ institutions got a platform for online appointments, job openings and a pharmacy webshop. |
 | Industry / service | Zorg / Webplatform | Healthcare / Web platform |
 | Client | Duitse aanbieder van adres- en informatiegegevens over zorg- en welzijnsinstellingen | German address and information provider for medical and social institutions |
@@ -3298,7 +3294,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/application-for-medical-emergency-help | https://www.heliosbenelux.nl/en/our-work/application-for-medical-emergency-help |
-| Title tag | Noodhulp-app die automatisch familie waarschuwt bij een medisch noodgeval, Duitsland | Helios Benelux | Emergency app that automatically alerts family in a medical emergency, Germany | Helios Benelux |
+| Title tag | Noodhulp-app die familie direct waarschuwt | Helios Benelux | Emergency app that alerts family instantly | Helios Benelux |
 | Meta description | Een Duitse klant kreeg een Android-app die bij een medisch noodgeval automatisch noodcontacten belt, een bericht stuurt en de locatie deelt. | A German client got an Android app that automatically calls emergency contacts, sends a message and shares the location in a medical emergency. |
 | Industry / service | Zorg / Mobiele apps | Healthcare / Mobile apps |
 | Client | Duitse opdrachtgever in de zorg | German client in healthcare |
@@ -3383,7 +3379,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/e-commerce-platform-customization | https://www.heliosbenelux.nl/en/our-work/e-commerce-platform-customization |
-| Title tag | 3D-productconfigurator en nieuw e-commerceplatform voor een Amerikaanse drinkwarefabrikant | Helios Benelux | 3D product customiser and rebuilt e-commerce platform for a US drinkware manufacturer | Helios Benelux |
+| Title tag | 3D-productconfigurator en e-commerceplatform | Helios Benelux | 3D product configurator and e-commerce | Helios Benelux |
 | Meta description | Een Amerikaanse drinkwarefabrikant liet zijn e-commerceplatform opnieuw bouwen, met een 3D-configurator waarmee klanten zelf bekers ontwerpen. | A US drinkware manufacturer had its e-commerce platform rebuilt, with a 3D customiser that lets buyers design their own tumblers. |
 | Industry / service | Retail & e-commerce / E-commerce | Retail & e-commerce / E-commerce |
 | Client | Amerikaanse fabrikant van drinkware, met verkoop via B2B-webkanalen en winkels | US drinkware manufacturer selling through B2B online channels and retail stores |
@@ -3468,7 +3464,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/ethereum-based-solution-for-luxury-watches | https://www.heliosbenelux.nl/en/our-work/ethereum-based-solution-for-luxury-watches |
-| Title tag | Blockchain-register en marktplaats op Ethereum voor een Europese luxehorlogemaker | Helios Benelux | Ethereum blockchain registry and marketplace for a European luxury watchmaker | Helios Benelux |
+| Title tag | Ethereum-register voor luxehorloges | Helios Benelux | Ethereum registry for luxury watches | Helios Benelux |
 | Meta description | Een Europese horlogemaker kreeg een Ethereum-register waarin luxe horloges worden geregistreerd, geverifieerd en veilig verhandeld. | A European watchmaker got an Ethereum registry in which luxury watches are registered, verified and traded securely. |
 | Industry / service | Luxegoederen / Blockchain | Luxury goods / Blockchain |
 | Client | Europese fabrikant van luxe horloges | European luxury watch manufacturer |
@@ -3547,7 +3543,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/iot-based-lock-access-system | https://www.heliosbenelux.nl/en/our-work/iot-based-lock-access-system |
-| Title tag | Smartphone als sleutel: IoT-toegangssysteem met Bluetooth Low Energy voor woning en werk | Helios Benelux | Smartphone as key: IoT access control with Bluetooth Low Energy for homes and workplaces | Helios Benelux |
+| Title tag | Smartphone als sleutel: IoT-toegang via BLE | Helios Benelux | Smartphone as key: IoT access with BLE | Helios Benelux |
 | Meta description | Een innovator in toegangscontrole liet een iOS-app bouwen die de fysieke sleutel vervangt en werkt met al geïnstalleerde sloten. | An access control innovator had an iOS app built that replaces the physical key and works with locks already installed. |
 | Industry / service | Beveiliging & toegang / IoT & mobiel | Security & access / IoT & mobile |
 | Client | Innovator in toegangscontrolesystemen voor woningen | Innovator in access control systems for homes |
@@ -3638,7 +3634,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/mobile-application-for-taxi-booking | https://www.heliosbenelux.nl/en/our-work/mobile-application-for-taxi-booking |
-| Title tag | White-label taxi-app voor iOS en Android voor een internationale telematicaleverancier | Helios Benelux | White-label taxi booking app for iOS and Android for a global telematics provider | Helios Benelux |
+| Title tag | White-label taxi-app voor iOS en Android | Helios Benelux | White-label taxi app for iOS and Android | Helios Benelux |
 | Meta description | Een internationale telematicaleverancier kreeg een white-label taxi-app die passagiers en chauffeurs in realtime met elkaar verbindt. | A global telematics provider got a white-label taxi app that connects passengers and drivers in real time. |
 | Industry / service | Mobiliteit & logistiek / Mobiele apps | Mobility & logistics / Mobile apps |
 | Client | Internationale leverancier van hardware en software voor fleetmanagement en telematica, actief in 24 landen | Global hardware and software provider for fleet management and telematics, operating in 24 countries |
@@ -3721,7 +3717,7 @@ Every case page shows, in this order: H1 (title, keywords in orange), summary, c
 | | Nederlands | English |
 |---|---|---|
 | URL | https://www.heliosbenelux.nl/ons-werk/mobile-prepaid-card-processing-system | https://www.heliosbenelux.nl/en/our-work/mobile-prepaid-card-processing-system |
-| Title tag | Mobiele prepaidkaart-app met verrijkte transactiegegevens voor een Europese fintech | Helios Benelux | Mobile prepaid card app with enriched transaction data for a European fintech | Helios Benelux |
+| Title tag | Prepaidkaart-app voor een Europese fintech | Helios Benelux | Prepaid card app for a European fintech | Helios Benelux |
 | Meta description | Een Europese fintech liet een platform voor prepaidkaarten bouwen dat elke transactie verrijkt met gegevens over de winkelier. | A European fintech had a prepaid card platform built that enriches every transaction with information about the merchant. |
 | Industry / service | Fintech / Mobiele apps | Fintech / Mobile apps |
 | Client | Europese aanbieder van fintechoplossingen | European provider of fintech solutions |

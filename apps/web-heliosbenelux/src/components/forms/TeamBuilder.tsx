@@ -23,7 +23,7 @@ const startWeeks: Record<Start, number> = { asap: 3, weeks: 3, flexible: 6 };
  * The estimate shows team composition and expected start; price on request (PRD D12 default).
  */
 export function TeamBuilder({ locale, t, f }: { locale: Locale; t: Dictionary["builder"]; f: Dictionary["forms"] }) {
-  const { submit, sending, status, setStatus, setTurnstileToken } = useLeadSubmit(locale, f.error);
+  const { submit, sending, status, setStatus, setTurnstileToken, turnstileKey } = useLeadSubmit(locale, f.error);
   const [step, setStep] = useState(0);
   const [rows, setRows] = useState<Row[]>([{ id: 1, role: "backend", count: 2, skills: "" }]);
   const [start, setStart] = useState<Start>("asap");
@@ -239,7 +239,7 @@ export function TeamBuilder({ locale, t, f }: { locale: Locale; t: Dictionary["b
             </div>
             <ConsentCheckbox locale={locale} f={f} error={errors.consent} />
             <Honeypot />
-            <Turnstile onToken={setTurnstileToken} language={locale} />
+            <Turnstile key={turnstileKey} onToken={setTurnstileToken} language={locale} />
           </>
         )}
 

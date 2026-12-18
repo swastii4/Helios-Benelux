@@ -10,7 +10,7 @@ import { formString, useLeadSubmit } from "./useLeadSubmit";
 
 /** Callback request with unique time slots in Europe/Amsterdam (PRD FR-F3). */
 export function CallbackForm({ locale, f, c }: { locale: Locale; f: Dictionary["forms"]; c: Dictionary["callback"] }) {
-  const { submit, sending, status, setStatus, setTurnstileToken } = useLeadSubmit(locale, f.error);
+  const { submit, sending, status, setStatus, setTurnstileToken, turnstileKey } = useLeadSubmit(locale, f.error);
   const [errors, setErrors] = useState<Record<string, string>>({});
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -49,7 +49,7 @@ export function CallbackForm({ locale, f, c }: { locale: Locale; f: Dictionary["
       </div>
       <ConsentCheckbox locale={locale} f={f} error={errors.consent} />
       <Honeypot />
-      <Turnstile onToken={setTurnstileToken} language={locale} />
+      <Turnstile key={turnstileKey} onToken={setTurnstileToken} language={locale} />
       <FormStatus message={status} />
       <button type="submit" className="btn btn--secondary form__submit" disabled={sending}>
         {sending ? f.sending : c.submit}
